@@ -9,12 +9,11 @@ int main() {
     str input;
     cin >> input;
     vector<char> vec(input.begin(), input.end());
-    vec.insert(vec.begin(), 'r');
 
     int total = 0;
-    int pos = 0;
+    int pos = 1;
     int prevPos = 0;
-    int index = 0;
+    int index = 1;
     int target = 0;
     while (true) {
         if (index == 12) {
